@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Only fetches the Inno Setup compiler used by build.ps1 -->
+  <PropertyGroup><TargetFramework>net10.0</TargetFramework></PropertyGroup>
+  <ItemGroup><PackageReference Include="Tools.InnoSetup" Version="7.1.1" GeneratePathProperty="true" /></ItemGroup>
+  <Target Name="InnoPath"><Message Importance="high" Text="$(PkgTools_InnoSetup)" /></Target>
+</Project>
