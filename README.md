@@ -45,3 +45,7 @@ With the .NET 10 SDK:
 | `Shifter.cs` | Voice changer |
 | `Dsp.cs` | Gate, tone, loudness, clock-drift correction |
 | `Params.cs` | Every control, and the built-in voices |
+
+## Licence
+
+[MIT](LICENSE). Bundled components are listed in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
